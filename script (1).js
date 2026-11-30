@@ -1,0 +1,1 @@
+function bk(){var n=document.getElementById('n').value||'a client',s=document.getElementById('s').value,d=document.getElementById('d').value;var t='Hi Harsheen Makeovers, I am '+n+'. I would like to book '+s+(d?' on '+d:'')+'.';window.open('https://wa.me/918630628142?text='+encodeURIComponent(t),'_blank')}
